@@ -1,86 +1,1549 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="Description" content="Personal Blog"></meta>
-  <meta
-    property="og:title"
-    content="Meghana Seetharam's webpage"
-    key="title"
-   />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Meghana Seetharam</title>
-  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.16/dist/tailwind.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-        crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <link rel="icon" href="assets/favicon.png" type="image/png">
-</head>
-<body class="flex flex-col min-h-screen">
-    <div class="container mx-auto py-5 sm:py-10">
-        <img class="object-cover w-40 h-40 sm:w-48 sm:h-48 rounded-full border-4 border-slate-200 overflow-hidden mx-auto my-auto"
-            src="assets/meghana.jpeg"
-            alt="meghana seetharam"/>
-    </div>
-    <h1 class="text-2xl sm:text-5xl text-center mt-4">Meghana Seetharam</h1>
-    <p class="text-sm text-gray-600 text-center m-2">Pronounced: <span class="italic">may-guh-naa</span></p>
-    <h1 class="text-xl text-center my-4">Staff Engineer, California</h1>
+  <meta
+    name="description"
+    content="Meghana Seetharam — Senior Staff Engineer building ML platforms, large-scale data systems, and AI products. Currently Capital One; previously Spotify and AWS."
+  />
+  <meta property="og:title" content="Meghana Seetharam" />
+  <meta
+    property="og:description"
+    content="Senior Staff Engineer building ML platforms, large-scale data systems, and AI products. Currently Capital One; previously Spotify and AWS."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://meghana.xyz/" />
+  <meta property="og:image" content="https://meghana.xyz/assets/meghana-hero.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:creator" content="@mdravida19" />
+  <meta name="twitter:title" content="Meghana Seetharam" />
+  <meta
+    name="twitter:description"
+    content="Senior Staff Engineer building ML platforms, large-scale data systems, and AI products. Currently Capital One; previously Spotify and AWS."
+  />
+  <meta name="twitter:image" content="https://meghana.xyz/assets/meghana-hero.jpg" />
+  <link rel="canonical" href="https://meghana.xyz/" />
+  <link rel="alternate" type="text/markdown" href="/llms.txt" title="LLM-readable profile" />
+  <link rel="icon" href="assets/favicon.png" type="image/png" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://meghana.xyz/#website",
+          "url": "https://meghana.xyz/",
+          "name": "Meghana Seetharam",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ProfilePage",
+          "@id": "https://meghana.xyz/#profilepage",
+          "url": "https://meghana.xyz/",
+          "name": "Meghana Seetharam",
+          "dateModified": "2026-12-31",
+          "isPartOf": { "@id": "https://meghana.xyz/#website" },
+          "mainEntity": { "@id": "https://meghana.xyz/#person" }
+        },
+        {
+          "@type": "Person",
+          "@id": "https://meghana.xyz/#person",
+          "name": "Meghana Seetharam",
+          "alternateName": ["Meghana Dravida Seetharam"],
+          "url": "https://meghana.xyz/",
+          "image": "https://meghana.xyz/assets/meghana-hero.jpg",
+          "jobTitle": "Senior Staff Engineer",
+          "description": "Senior Staff Engineer leading AI-driven growth and experimentation at Capital One. Previously Staff Engineer at Spotify (7.5 years) and Software Development Engineer at AWS.",
+          "worksFor": {
+            "@type": "Organization",
+            "name": "Capital One"
+          },
+          "homeLocation": {
+            "@type": "Place",
+            "name": "San Francisco Bay Area, California"
+          },
+          "alumniOf": [
+            {
+              "@type": "CollegeOrUniversity",
+              "name": "Georgia Institute of Technology"
+            },
+            {
+              "@type": "CollegeOrUniversity",
+              "name": "R. V. College of Engineering, Bangalore"
+            },
+            {
+              "@type": "Organization",
+              "name": "Spotify"
+            },
+            {
+              "@type": "Organization",
+              "name": "Amazon Web Services (AWS)"
+            }
+          ],
+          "sameAs": [
+            "https://www.linkedin.com/in/meghana-seetharam/",
+            "https://github.com/mdravida19",
+            "https://x.com/mdravida19",
+            "https://buildher.substack.com/"
+          ],
+          "knowsAbout": [
+            "Machine Learning Platforms",
+            "Multi-Modal AI Systems",
+            "Agentic AI Workflows",
+            "AI-Driven Growth and Experimentation",
+            "Distributed Entity Matching",
+            "Retrieval and Approximate Nearest-Neighbor Search",
+            "Data Labeling and Human-in-the-Loop ML",
+            "Contextual Multi-Armed Bandits"
+          ],
+          "award": [
+            "2nd Place — StartupSac Warm-Up Pitch Competition / Mock Investor Salon (Storiel, Dec 2024)",
+            "2nd Place — StartupSac Traction Labs Hackathon (AI Regulatory Compliance, 2025)",
+            "UC Berkeley x NSF I-Corps Cohort (2025)"
+          ]
+        },
+        {
+          "@type": "Article",
+          "headline": "How We Generated Millions of Content Annotations",
+          "url": "https://engineering.atspotify.com/2024/10/how-we-generated-millions-of-content-annotations/",
+          "datePublished": "2024-10",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Spotify Engineering"
+          },
+          "author": { "@id": "https://meghana.xyz/#person" }
+        },
+        {
+          "@type": "ItemList",
+          "name": "Projects by Meghana Seetharam",
+          "itemListElement": [
+            {
+              "@type": "CreativeWork",
+              "position": 1,
+              "name": "Echograde",
+              "description": "Voice AI for sales that automatically evaluates calls with an LLM judge and iterates on agent prompts."
+            },
+            {
+              "@type": "CreativeWork",
+              "position": 2,
+              "name": "Storiel",
+              "description": "AI story-editing and manuscript-feedback tool that analyzes pacing, character arcs, and comps in under a minute."
+            },
+            {
+              "@type": "CreativeWork",
+              "position": 3,
+              "name": "Writefin",
+              "description": "AI tool for CPAs to clean trial balances, draft balance sheets and cash flow statements, and run ratio checks."
+            },
+            {
+              "@type": "CreativeWork",
+              "position": 4,
+              "name": "Rightsize AI",
+              "description": "Diffusion-based virtual try-on rendering apparel across diverse body types."
+            },
+            {
+              "@type": "CreativeWork",
+              "position": 5,
+              "name": "Helix AI",
+              "description": "Shared dataset registry and quality layer unifying ScaleAI, Labelbox, LabelStudio, and SnorkelAI."
+            },
+            {
+              "@type": "CreativeWork",
+              "position": 6,
+              "name": "Mindfully",
+              "description": "Crowd-sourced directory of weight-neutral, Health-At-Every-Size healthcare providers."
+            },
+            {
+              "@type": "CreativeWork",
+              "position": 7,
+              "name": "DocSmry",
+              "description": "AI document summarizer (100+ downloads in week 1)."
+            },
+            {
+              "@type": "CreativeWork",
+              "position": 8,
+              "name": "ExoStories",
+              "description": "Interactive exoplanet habitability learning app for NASA Space Apps."
+            }
+          ]
+        }
+      ]
+    }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --bg: #faf9f6;
+      --surface: #ffffff;
+      --surface-subtle: #f3f1ec;
+      --ink: #18181b;
+      --ink-secondary: #4a4a52;
+      --ink-muted: #71717a;
+      --border: #e6e2d8;
+      --border-strong: #d4cfc3;
+      --accent: #1b4d3e;
+      --accent-hover: #13382d;
+      --accent-soft: #eaf3ef;
+      --accent-border: #c5dfd4;
+      --shadow-sm: 0 1px 2px rgba(24, 24, 27, 0.04);
+      --shadow-md: 0 12px 28px -14px rgba(24, 24, 27, 0.14);
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 18px;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-serif: 'Instrument Serif', Georgia, Cambria, serif;
+    }
 
-    <div class="flex flex-wrap md:flex-nowrap sm:flex-row items-center justify-center gap-2 my-2">
-        <a target="_blank" href="https://www.linkedin.com/in/meghana-seetharam/"
-        class="px-3 py-2 rounded mx-2 flex items-center">
-            <i class="fab fa-linkedin fa-2x mr-2"></i>
-        </a>
-        <a target="_blank" href="https://github.com/mdravida19"
-            class="px-3 py-2 rounded mx-2 flex items-center">
-            <i class="fab fa-github fa-2x mr-2"></i>
-        </a>
-        <a target="_blank" href="https://x.com/mdravida19"
-            class="px-3 py-2 rounded mx-2 flex items-center">
-            <i class="fab fa-x fa-2x mr-2"></i>
-        </a>
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      color: var(--ink);
+      background-color: var(--bg);
+      line-height: 1.6;
+      font-size: 15px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      transition: color 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
+    }
+
+    a:hover {
+      color: var(--accent-hover);
+    }
+
+    /* Navigation */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      background-color: rgba(250, 249, 246, 0.88);
+      border-bottom: 1px solid rgba(230, 226, 216, 0.78);
+    }
+
+    .nav-inner {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 0.8rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .brand {
+      font-weight: 700;
+      font-size: 0.94rem;
+      letter-spacing: -0.01em;
+      color: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .brand-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: var(--accent);
+      display: inline-block;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.4rem;
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+
+    .nav-links a {
+      color: var(--ink-secondary);
+    }
+
+    .nav-links a:hover {
+      color: var(--ink);
+    }
+
+    /* Main Container */
+    main {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 0 1.5rem 4rem;
+    }
+
+    section {
+      padding: 2.75rem 0;
+      border-top: 1px solid var(--border);
+    }
+
+    section:first-of-type {
+      border-top: none;
+      padding-top: 3rem;
+    }
+
+    .section-eyebrow {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      margin: 0 0 0.35rem;
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.9rem, 3vw, 2.4rem);
+      font-weight: 400;
+      line-height: 1.12;
+      letter-spacing: -0.01em;
+      margin: 0 0 1.4rem;
+      color: var(--ink);
+    }
+
+    .section-lead {
+      color: var(--ink-secondary);
+      max-width: 660px;
+      margin: -0.95rem 0 1.45rem;
+      font-size: 0.92rem;
+    }
+
+    /* Hero */
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 215px 1fr;
+      gap: 2.25rem;
+      align-items: center;
+    }
+
+    .hero-photo {
+      width: 215px;
+      aspect-ratio: 3 / 4;
+      border-radius: var(--radius-lg);
+      object-fit: cover;
+      object-position: center top;
+      border: 4px solid var(--surface);
+      box-shadow: 0 14px 32px -14px rgba(24, 24, 27, 0.22), 0 0 0 1px var(--border);
+      display: block;
+    }
+
+    .hero-name-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 0.55rem 0.9rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .hero-name {
+      font-family: var(--font-serif);
+      font-size: clamp(2.5rem, 4.8vw, 3.55rem);
+      font-weight: 400;
+      line-height: 1.03;
+      margin: 0;
+      letter-spacing: -0.015em;
+    }
+
+    .pronunciation {
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      padding: 0.16rem 0.58rem;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .hero-role {
+      font-size: 1.02rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin: 0 0 1.05rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    .hero-location {
+      font-weight: 500;
+      color: var(--ink-muted);
+    }
+
+    .hero-bio {
+      color: var(--ink-secondary);
+      font-size: 0.97rem;
+      max-width: 630px;
+      margin: 0 0 1.35rem;
+    }
+
+    .hero-bio p {
+      margin: 0 0 0.7rem;
+    }
+
+    .hero-bio p:last-child {
+      margin-bottom: 0;
+    }
+
+    .social-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+    }
+
+    .social-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.42rem;
+      padding: 0.46rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.83rem;
+      font-weight: 600;
+      color: var(--ink);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .social-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    .social-btn.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .social-btn.primary:hover {
+      background: var(--accent-hover);
+      border-color: var(--accent-hover);
+      color: #ffffff;
+    }
+
+    .social-btn svg {
+      width: 14px;
+      height: 14px;
+      flex-shrink: 0;
+    }
+
+    /* Stats Strip */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 0.9rem;
+      margin-top: 2.2rem;
+    }
+
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 1rem 1.15rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .stat-value {
+      font-family: var(--font-serif);
+      font-size: 1.9rem;
+      line-height: 1.05;
+      color: var(--accent);
+      margin-bottom: 0.2rem;
+    }
+
+    .stat-label {
+      font-size: 0.8rem;
+      color: var(--ink-secondary);
+      line-height: 1.38;
+    }
+
+    /* Filter Bar */
+    .section-header-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.85rem;
+      margin-bottom: 1.4rem;
+    }
+
+    .section-header-row .section-title {
+      margin-bottom: 0;
+    }
+
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.38rem;
+    }
+
+    .filter-pill {
+      font-family: var(--font-sans);
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.36rem 0.8rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink-secondary);
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .filter-pill:hover {
+      border-color: var(--border-strong);
+      color: var(--ink);
+    }
+
+    .filter-pill.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    /* Highlight Cards */
+    .work-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .work-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 1.25rem 1.35rem;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    }
+
+    .work-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--border-strong);
+    }
+
+    .work-card.hidden {
+      display: none;
+    }
+
+    .work-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-bottom: 0.5rem;
+      font-size: 0.73rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+    }
+
+    .work-org {
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .work-headline-metric {
+      font-family: var(--font-serif);
+      font-size: 1.45rem;
+      line-height: 1.12;
+      color: var(--accent);
+      margin: 0 0 0.25rem;
+    }
+
+    .work-title {
+      font-size: 1rem;
+      font-weight: 700;
+      line-height: 1.3;
+      margin: 0 0 0.45rem;
+      color: var(--ink);
+    }
+
+    .work-desc {
+      font-size: 0.88rem;
+      color: var(--ink-secondary);
+      margin: 0 0 0.8rem;
+      flex-grow: 1;
+    }
+
+    .work-desc a {
+      text-decoration: underline;
+      text-decoration-color: var(--accent-border);
+      text-underline-offset: 2px;
+      font-weight: 500;
+    }
+
+    .work-desc a:hover {
+      text-decoration-color: var(--accent);
+    }
+
+    .work-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.32rem;
+    }
+
+    .work-tags span {
+      font-size: 0.71rem;
+      color: var(--ink-muted);
+      background: var(--surface-subtle);
+      padding: 0.16rem 0.5rem;
+      border-radius: 6px;
+      font-weight: 500;
+    }
+
+    /* Earlier & Org Foundations Strip */
+    .foundations-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.95rem;
+      margin-top: 1rem;
+    }
+
+    .foundation-card {
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 1rem 1.25rem;
+      font-size: 0.85rem;
+      color: var(--ink-secondary);
+      line-height: 1.5;
+    }
+
+    .foundation-card strong {
+      display: block;
+      color: var(--ink);
+      font-size: 0.9rem;
+      margin-bottom: 0.2rem;
+    }
+
+    .foundation-card a {
+      text-decoration: underline;
+      text-decoration-color: var(--accent-border);
+      text-underline-offset: 2px;
+      font-weight: 500;
+    }
+
+    /* Tiered Projects Grid */
+    .projects-sublabel {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink-muted);
+      margin: 0 0 0.75rem;
+    }
+
+    .projects-sublabel.spaced {
+      margin-top: 1.5rem;
+    }
+
+    .projects-featured-grid {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 0.95rem;
+    }
+
+    .projects-featured-grid .proj-card {
+      grid-column: span 2;
+    }
+
+    .projects-featured-grid .proj-card.lead {
+      grid-column: span 3;
+      border-top: 2px solid var(--accent);
+    }
+
+    .projects-fun-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.95rem;
+    }
+
+    .proj-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 1.15rem 1.3rem;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .proj-card.compact {
+      background: var(--surface-subtle);
+      box-shadow: none;
+      padding: 1rem 1.15rem;
+    }
+
+    .proj-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .proj-name {
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--ink);
+      margin: 0;
+    }
+
+    .proj-year {
+      font-size: 0.76rem;
+      font-weight: 500;
+      color: var(--ink-muted);
+      white-space: nowrap;
+    }
+
+    .proj-desc {
+      font-size: 0.87rem;
+      color: var(--ink-secondary);
+      margin: 0;
+      flex-grow: 1;
+    }
+
+    /* Recognition & Community Grid */
+    .awards-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.9rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .awards-grid li {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      border-radius: var(--radius-md);
+      padding: 1rem 1.2rem;
+      box-shadow: var(--shadow-sm);
+      font-size: 0.86rem;
+      color: var(--ink-secondary);
+      line-height: 1.45;
+    }
+
+    .awards-grid strong {
+      display: block;
+      color: var(--ink);
+      font-weight: 600;
+      margin-bottom: 0.15rem;
+    }
+
+    .awards-grid a {
+      text-decoration: underline;
+      text-decoration-color: var(--accent-border);
+      text-underline-offset: 2px;
+      font-weight: 500;
+    }
+
+    /* Writing & Substack */
+    .writing-grid {
+      display: grid;
+      grid-template-columns: 0.92fr 1.08fr;
+      gap: 1.2rem;
+      align-items: stretch;
+    }
+
+    .blog-feature {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      color: inherit;
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .blog-feature:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+      color: inherit;
+    }
+
+    .blog-thumb {
+      height: 175px;
+      background: var(--surface-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-bottom: 1px solid var(--border);
+      padding: 1rem;
+    }
+
+    .blog-thumb img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+    }
+
+    .blog-body {
+      padding: 1.25rem 1.4rem;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .blog-kicker {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 0.35rem;
+    }
+
+    .blog-body h3 {
+      font-size: 1.02rem;
+      font-weight: 700;
+      margin: 0 0 0.45rem;
+      line-height: 1.32;
+    }
+
+    .blog-body p {
+      font-size: 0.87rem;
+      color: var(--ink-secondary);
+      margin: 0 0 0.85rem;
+      flex-grow: 1;
+    }
+
+    .blog-link {
+      font-size: 0.83rem;
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    .substack-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 1.55rem 1.65rem;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.25rem;
+    }
+
+    .substack-header {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 0.65rem;
+    }
+
+    .substack-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .substack-icon svg {
+      width: 18px;
+      height: 18px;
+    }
+
+    .substack-kicker {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      display: block;
+    }
+
+    .substack-card h3 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin: 0.1rem 0 0;
+      line-height: 1.25;
+    }
+
+    .substack-card p {
+      font-size: 0.89rem;
+      color: var(--ink-secondary);
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    .substack-form {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    .substack-input {
+      flex: 1 1 180px;
+      min-width: 0;
+      font-family: var(--font-sans);
+      font-size: 0.87rem;
+      padding: 0.62rem 0.9rem;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg);
+      color: var(--ink);
+      outline: none;
+      transition: border-color 0.16s ease, box-shadow 0.16s ease;
+    }
+
+    .substack-input:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(27, 77, 62, 0.12);
+      background: #ffffff;
+    }
+
+    .substack-submit {
+      font-family: var(--font-sans);
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 0.62rem 1.15rem;
+      border-radius: 999px;
+      border: 1px solid var(--accent);
+      background: var(--accent);
+      color: #ffffff;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background-color 0.16s ease, transform 0.16s ease;
+    }
+
+    .substack-submit:hover {
+      background: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+
+    .substack-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding-top: 0.9rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+    }
+
+    .substack-footer a {
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 1.75rem 1.5rem 2.5rem;
+      color: var(--ink-muted);
+      font-size: 0.84rem;
+    }
+
+    .footer-inner {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.15rem;
+    }
+
+    .footer-links a {
+      color: var(--ink-secondary);
+      font-weight: 500;
+    }
+
+    .footer-links a:hover {
+      color: var(--accent);
+    }
+
+    /* Responsive */
+    @media (max-width: 820px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+      }
+
+      .hero-photo {
+        width: 185px;
+      }
+
+      .stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .work-grid,
+      .foundations-grid,
+      .projects-featured-grid,
+      .projects-fun-grid,
+      .writing-grid,
+      .awards-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .projects-featured-grid .proj-card,
+      .projects-featured-grid .proj-card.lead {
+        grid-column: span 1;
+      }
+    }
+
+    @media (max-width: 580px) {
+      .nav-links {
+        gap: 1rem;
+        font-size: 0.82rem;
+      }
+
+      section {
+        padding: 2.25rem 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="brand" href="#top">
+        <span class="brand-dot" aria-hidden="true"></span>
+        Meghana Seetharam
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#projects">Projects</a>
+        <a href="#recognition">Awards</a>
+        <a href="#writing">Writing</a>
+      </nav>
     </div>
-    <div class="flex flex-col p-5 sm:p-10">
-        <p class="text-lg px-10 sm:px-40 sm:text-xl text-slate-600 text-justify">
-            Hi! I’m a builder who enjoys shipping products across the stack (product, ML, data & backend, etc). I’ve taken several ideas to production scale at Spotify (Human-in-the-Loop labeling platform with 1m+ labels, ML Content Moderation for 500m+ assets), creating teams and leading the tech & product roadmaps.
-            <br /><br />
-            I love working on hack projects and write the occasional blog. Thanks for stopping by! ✌🏽
-        </p>
-    </div>
-    <div class="flex flex-col p-5 sm:p-10 items-center justify-center">
-        <h1 class="text-2xl font-bold border-black mb-4">Fun Projects</h1>
-        <div class="flex flex-wrap md:flex-nowrap justify-center lg:space-x-4 md:space-x-4">
-            <div class="flex flex-col my-4 hover:cursor-pointer rounded h-[304px] w-60 shadow-lg border">
-                <a class="flex flex-col p-2 items-center" href="https://engineering.atspotify.com/2024/10/how-we-generated-millions-of-content-annotations/" target="_blank" >
-                    <img class="object-cover"
-                    src="assets/spot.png" >
-                    <p class="text-sm text-slate-600 p-2 text-center">
-                        Building an Annotation Platform for Machine Learning at Spotify's scale.
-                    </p>
-                  </a>
-            </div>
-            <div class="flex flex-col my-4 hover:cursor-pointer rounded h-[304px] w-60 shadow-lg border">
-                <a class="flex flex-col p-2 items-center" href="https://mindfully-5198f.web.app/#/" target="_blank" >
-                    <img class="object-cover"
-                    src="assets/mindfully.png" >
-                    <p class="text-sm text-slate-600 p-2 text-center">
-                        A crowd-sourced collection of weight-neutral healthcare professionals that practice Health-At-Every-Size.
-                    </p>
-                  </a>
-            </div>
-            <div class="flex flex-col my-4 hover:cursor-pointer rounded h-[304px] w-60 shadow-lg border" >
-                <a class="flex flex-col p-2 items-center" href="https://sites.google.com/view/docsmry/home?authuser=0" target="_blank">
-                    <img class="object-cover bg-gray-100"
-                    src="assets/smry.png" >
-                    <p class="text-sm text-slate-600 p-2 text-center">
-                        An extension to summarize large documents using AI.
-                    </p>
-                  </a>
-            </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section aria-label="Introduction">
+      <div class="hero-grid">
+        <div>
+          <img
+            class="hero-photo"
+            src="assets/meghana-hero.jpg"
+            alt="Meghana Seetharam"
+            width="215"
+            height="287"
+          />
         </div>
+
+        <div>
+          <div class="hero-name-row">
+            <h1 class="hero-name">Meghana Seetharam</h1>
+            <span class="pronunciation">may-guh-naa</span>
+          </div>
+
+          <p class="hero-role">
+            <span>Senior Staff Engineer</span>
+            <span class="hero-location" aria-hidden="true">&middot;</span>
+            <span class="hero-location">San Francisco Bay Area</span>
+          </p>
+
+          <div class="hero-bio">
+            <p>
+              I build ML platforms, large-scale data systems, and AI products. Over the past decade I worked on
+              cloud identity at AWS, built content understanding, matching, and training-data platforms from
+              scratch at Spotify, and now lead AI-driven growth and experimentation at Capital One.
+            </p>
+            <p>
+              Outside work, I build projects, volunteer as a mentor and hackathon judge, and write occasionally. &#9996;&#127997;
+            </p>
+          </div>
+
+          <div class="social-row">
+            <a
+              class="social-btn primary"
+              href="https://www.linkedin.com/in/meghana-seetharam/"
+              target="_blank"
+              rel="me noopener noreferrer"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+              </svg>
+              LinkedIn
+            </a>
+            <a
+              class="social-btn"
+              href="https://github.com/mdravida19"
+              target="_blank"
+              rel="me noopener noreferrer"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+              </svg>
+              GitHub
+            </a>
+            <a
+              class="social-btn"
+              href="https://x.com/mdravida19"
+              target="_blank"
+              rel="me noopener noreferrer"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+              </svg>
+              X
+            </a>
+            <a
+              class="social-btn"
+              href="https://buildher.substack.com/"
+              target="_blank"
+              rel="me noopener noreferrer"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M22.539 8.242H1.46V5.406h21.08v2.836zM1.46 10.812V24L12 18.11 22.54 24V10.812H1.46zM22.54 0H1.46v2.836h21.08V0z"/>
+              </svg>
+              BuildHer
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Proof Strip -->
+      <div class="stats-grid" aria-label="Highlights">
+        <div class="stat-card">
+          <div class="stat-value">10+ yrs</div>
+          <div class="stat-label">Capital One, Spotify, AWS</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">500M+</div>
+          <div class="stat-label">Media assets processed daily</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">6+</div>
+          <div class="stat-label">0&rarr;1 production platforms</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">350+</div>
+          <div class="stat-label">Org scope at Capital One</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work -->
+    <section id="work" aria-labelledby="work-heading">
+      <div class="section-header-row">
+        <div>
+          <p class="section-eyebrow">Work</p>
+          <h2 id="work-heading" class="section-title">Platform &amp; ML Systems</h2>
+        </div>
+
+        <div class="filter-pills" role="tablist" aria-label="Filter work">
+          <button class="filter-pill active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="filter-pill" data-filter="ai" role="tab" aria-selected="false">ML &amp; Agents</button>
+          <button class="filter-pill" data-filter="retrieval" role="tab" aria-selected="false">Matching</button>
+          <button class="filter-pill" data-filter="platform" role="tab" aria-selected="false">Platforms</button>
+        </div>
+      </div>
+      <p class="section-lead">
+        Currently leading AI-driven growth and experimentation across a 350+ person org at Capital One. Selected earlier work from Spotify and AWS:
+      </p>
+
+      <div class="work-grid">
+        <article class="work-card" data-category="ai platform">
+          <div class="work-meta">
+            <span class="work-org">Spotify &middot; 100+ Engineers</span>
+            <span>2025 &ndash; 2026</span>
+          </div>
+          <div class="work-headline-metric">Days &rarr; Minutes, 10&times; cheaper</div>
+          <h3 class="work-title">Content Intelligence &amp; Agentic Workflows</h3>
+          <p class="work-desc">
+            Set multi-year technical direction across 100+ engineers for content intelligence, age assurance, and
+            minor protection. Built the pre-publication framework gating launches like
+            <a href="https://newsroom.spotify.com/2025-08-26/introducing-messages-a-new-way-to-share-what-you-love-on-spotify-with-friends-and-family/" target="_blank" rel="noopener noreferrer">Spotify Messages</a>
+            and shaped org-wide agentic workflows (reusable skills, eval loops, human review).
+          </p>
+          <div class="work-tags">
+            <span>Agentic Workflows</span>
+            <span>Content Safety</span>
+            <span>Platform Strategy</span>
+          </div>
+        </article>
+
+        <article class="work-card" data-category="ai platform">
+          <div class="work-meta">
+            <span class="work-org">Spotify &middot; 0&rarr;1</span>
+            <span>2021 &ndash; 2025</span>
+          </div>
+          <div class="work-headline-metric">50%+ of Spotify ML &middot; 10&times; throughput</div>
+          <h3 class="work-title">ML Training Data Platform</h3>
+          <p class="work-desc">
+            Drove internal discovery, build-vs-buy, and vendor licensing negotiations, then built Spotify&rsquo;s
+            shared annotation platform from scratch. Supplies millions of human and LLM-judged labels across 14+
+            core use cases &mdash; featured on the
+            <a href="https://engineering.atspotify.com/2024/10/how-we-generated-millions-of-content-annotations/" target="_blank" rel="noopener noreferrer">Spotify Engineering Blog</a>.
+          </p>
+          <div class="work-tags">
+            <span>Build vs. Buy</span>
+            <span>Human-in-the-Loop</span>
+            <span>LLM Judges</span>
+          </div>
+        </article>
+
+        <article class="work-card" data-category="ai retrieval">
+          <div class="work-meta">
+            <span class="work-org">Spotify &middot; Multi-Modal ML</span>
+            <span>2023 &ndash; 2026</span>
+          </div>
+          <div class="work-headline-metric">500M+ media/day &middot; 100% vs. 25.6% recall</div>
+          <h3 class="work-title">Multi-Modal Understanding &amp; Video ID</h3>
+          <p class="work-desc">
+            Architected multi-modal pipelines across image, text, audio, and video. Shipped Spotify&rsquo;s first
+            video content ID using segment-level embeddings and nearest-neighbor search, outperforming perceptual
+            hashing across 14 evasion tactics.
+          </p>
+          <div class="work-tags">
+            <span>Multi-Modal ML</span>
+            <span>Embeddings</span>
+            <span>ANN Search</span>
+          </div>
+        </article>
+
+        <article class="work-card" data-category="ai">
+          <div class="work-meta">
+            <span class="work-org">Spotify &middot; Applied Research</span>
+            <span>2024</span>
+          </div>
+          <div class="work-headline-metric">40% efficiency gain</div>
+          <h3 class="work-title">Contextual Bandits for Automated Decisions</h3>
+          <p class="work-desc">
+            Co-authored internal research applying contextual multi-armed bandits to map ML scores to operational
+            actions, paired with a simulator so product and ops leaders could weigh precision, recall, and cost directly.
+          </p>
+          <div class="work-tags">
+            <span>Applied Research</span>
+            <span>Contextual Bandits</span>
+            <span>Decision Systems</span>
+          </div>
+        </article>
+
+        <article class="work-card" data-category="retrieval platform">
+          <div class="work-meta">
+            <span class="work-org">Spotify &middot; Distributed Systems</span>
+            <span>2019 &ndash; 2023</span>
+          </div>
+          <div class="work-headline-metric">~$840K/yr saved &middot; 100M+ scale</div>
+          <h3 class="work-title">Entity Matching Re-Architecture</h3>
+          <p class="work-desc">
+            Rebuilt audio and metadata matching from PubSub queues to workflows. Lifted track-to-work royalty
+            coverage 10% and powered
+            <a href="https://newsroom.spotify.com/2020-07-08/head-of-songwriter-and-publishing-relations-jules-parker-explains-how-spotify-is-bringing-behind-the-scenes-creators-into-the-spotlight/" target="_blank" rel="noopener noreferrer">Songwriter Pages</a>,
+            <a href="https://newsroom.spotify.com/2021-02-01/spotify-launches-in-south-korea/" target="_blank" rel="noopener noreferrer">South Korea</a>,
+            and Rights Management for 5+ years.
+          </p>
+          <div class="work-tags">
+            <span>Apache Beam</span>
+            <span>BigTable</span>
+            <span>Audio Matching</span>
+          </div>
+        </article>
+
+        <article class="work-card" data-category="ai retrieval">
+          <div class="work-meta">
+            <span class="work-org">Spotify &middot; Consumer ML</span>
+            <span>2022</span>
+          </div>
+          <div class="work-headline-metric">100K+ MAU at launch</div>
+          <h3 class="work-title">Audiobooks &ldquo;More Like This&rdquo; Recommendations</h3>
+          <p class="work-desc">
+            Architected full-stack recommendations from batch pipelines to client integration, aligning product,
+            design, research, and engineering across four organizations for
+            <a href="https://newsroom.spotify.com/2022-09-20/with-audiobooks-launching-in-the-u-s-today-spotify-is-the-home-for-all-the-audio-you-love/" target="_blank" rel="noopener noreferrer">Audiobooks in Spotify Premium</a>.
+          </p>
+          <div class="work-tags">
+            <span>Recommendations</span>
+            <span>Full-Stack ML</span>
+            <span>Cross-Org Launch</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="foundations-grid" aria-label="Earlier and organizational foundations">
+        <div class="foundation-card">
+          <strong>Org-Wide Incident &amp; Reliability Framework &middot; Spotify (2021&ndash;2023)</strong>
+          Built the incident management, escalation, and blameless post-mortem standard adopted by 90% of a 300+ engineer org; still the team standard.
+        </div>
+        <div class="foundation-card">
+          <strong>AWS Cognito User Pools &amp; Hosted UI &middot; AWS (2017&ndash;2019)</strong>
+          Shipped core <a href="https://aws.amazon.com/blogs/aws/new-user-pools-for-amazon-cognito/" target="_blank" rel="noopener noreferrer">Cognito User Pools</a> features (50K+ daily federations) and GA control plane APIs for Hosted UI, OAuth 2.0, and SAML.
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" aria-labelledby="projects-heading">
+      <p class="section-eyebrow">Side Projects</p>
+      <h2 id="projects-heading" class="section-title">Projects</h2>
+
+      <p class="projects-sublabel">Applied AI &amp; MLOps</p>
+      <div class="projects-featured-grid">
+        <article class="proj-card lead">
+          <div class="proj-head">
+            <h3 class="proj-name">Echograde</h3>
+            <span class="proj-year">2025</span>
+          </div>
+          <p class="proj-desc">
+            Voice AI for sales that automatically evaluates calls with an LLM judge and iterates on agent prompts.
+          </p>
+        </article>
+
+        <article class="proj-card lead">
+          <div class="proj-head">
+            <h3 class="proj-name">Storiel</h3>
+            <span class="proj-year">2024 &ndash; 2025</span>
+          </div>
+          <p class="proj-desc">
+            AI story-editing and manuscript-feedback tool that analyzes pacing, character arcs, and comps in
+            under a minute.
+          </p>
+        </article>
+
+        <article class="proj-card">
+          <div class="proj-head">
+            <h3 class="proj-name">Writefin</h3>
+            <span class="proj-year">2025</span>
+          </div>
+          <p class="proj-desc">
+            AI tool for CPAs to clean trial balances, draft balance sheets and cash flow statements, and run
+            financial ratios.
+          </p>
+        </article>
+
+        <article class="proj-card">
+          <div class="proj-head">
+            <h3 class="proj-name">Rightsize AI</h3>
+            <span class="proj-year">2023</span>
+          </div>
+          <p class="proj-desc">
+            Diffusion-based virtual try-on rendering apparel across diverse body types.
+          </p>
+        </article>
+
+        <article class="proj-card">
+          <div class="proj-head">
+            <h3 class="proj-name">Helix AI</h3>
+            <span class="proj-year">2022 &ndash; 2023</span>
+          </div>
+          <p class="proj-desc">
+            Shared dataset registry and quality layer unifying ScaleAI, Labelbox, LabelStudio, and SnorkelAI.
+          </p>
+        </article>
+      </div>
+
+      <p class="projects-sublabel spaced">Fun Builds</p>
+      <div class="projects-fun-grid">
+        <article class="proj-card compact">
+          <div class="proj-head">
+            <h3 class="proj-name">Mindfully</h3>
+            <span class="proj-year">2022 &ndash; 2024</span>
+          </div>
+          <p class="proj-desc">
+            Crowd-sourced directory of weight-neutral, Health-At-Every-Size healthcare providers.
+          </p>
+        </article>
+
+        <article class="proj-card compact">
+          <div class="proj-head">
+            <h3 class="proj-name">DocSmry</h3>
+            <span class="proj-year">2023</span>
+          </div>
+          <p class="proj-desc">
+            AI document summarizer that reached 100+ downloads in its first week.
+          </p>
+        </article>
+
+        <article class="proj-card compact">
+          <div class="proj-head">
+            <h3 class="proj-name">ExoStories</h3>
+            <span class="proj-year">2024</span>
+          </div>
+          <p class="proj-desc">
+            Interactive exoplanet habitability learning app built for NASA Space Apps.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Awards, Hackathons & Community -->
+    <section id="recognition" aria-labelledby="recognition-heading">
+      <p class="section-eyebrow">Recognition &amp; Community</p>
+      <h2 id="recognition-heading" class="section-title">Awards, Hackathons &amp; Speaking</h2>
+
+      <ul class="awards-grid">
+        <li>
+          <strong>2nd Place &mdash; StartupSac Warm-Up Pitch</strong>
+          <a href="https://startupsac.com/mock-investor-salon-winners/" target="_blank" rel="noopener noreferrer">Mock Investor Salon</a> (Storiel, Dec 2024)
+        </li>
+        <li>
+          <strong>2nd Place &mdash; StartupSac Traction Labs Hackathon</strong>
+          AI Regulatory Compliance, with Sacramento State Carlsen Center (2025)
+        </li>
+        <li>
+          <strong>Volunteer Mentor &amp; Judge &mdash; Hornet Hacks 4.0</strong>
+          <a href="https://www.csus.edu/center/carlsen/center-spotlights/hornet-hacks.html" target="_blank" rel="noopener noreferrer">Sacramento State AI Hackathon</a> (Spring 2026)
+        </li>
+        <li>
+          <strong>UC Berkeley &times; NSF I-Corps &amp; Traction Labs</strong>
+          Educational customer-discovery cohorts (2025)
+        </li>
+        <li>
+          <strong>Volunteer Mentor &mdash; UC Davis Growth Factory Network</strong>
+          Applied AI &amp; product architecture mentoring (2026) &middot; Foundess Hatch (2025)
+        </li>
+        <li>
+          <strong>Speaker &mdash; Spotify AI Day &amp; Engineering Conferences</strong>
+          Agentic workflows, content signals &amp; retrieval at scale
+        </li>
+      </ul>
+    </section>
+
+    <!-- Writing -->
+    <section id="writing" aria-labelledby="writing-heading">
+      <p class="section-eyebrow">Writing</p>
+      <h2 id="writing-heading" class="section-title">Posts &amp; Newsletter</h2>
+
+      <div class="writing-grid">
+        <a
+          class="blog-feature"
+          href="https://engineering.atspotify.com/2024/10/how-we-generated-millions-of-content-annotations/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <div class="blog-thumb">
+            <img src="assets/spot.png" alt="Chart illustrating ML annotation growth at Spotify" />
+          </div>
+          <div class="blog-body">
+            <span class="blog-kicker">Spotify Engineering Blog</span>
+            <h3>How We Generated Millions of Content Annotations</h3>
+            <p>Building Spotify&rsquo;s shared annotation platform for machine learning at scale.</p>
+            <span class="blog-link">Read post &rarr;</span>
+          </div>
+        </a>
+
+        <div class="substack-card">
+          <div>
+            <div class="substack-header">
+              <div class="substack-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M22.539 8.242H1.46V5.406h21.08v2.836zM1.46 10.812V24L12 18.11 22.54 24V10.812H1.46zM22.54 0H1.46v2.836h21.08V0z"/>
+                </svg>
+              </div>
+              <div>
+                <span class="substack-kicker">Newsletter &middot; Substack</span>
+                <h3>BuildHer</h3>
+              </div>
+            </div>
+            <p>
+              Technology, engineering, and career insights &mdash; occasional essays on ML systems,
+              platforms, and building.
+            </p>
+          </div>
+
+          <form
+            class="substack-form"
+            action="https://buildher.substack.com/subscribe"
+            method="get"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <input
+              class="substack-input"
+              type="email"
+              name="email"
+              placeholder="Enter your email"
+              aria-label="Email address for BuildHer newsletter"
+              required
+            />
+            <button class="substack-submit" type="submit">Subscribe &rarr;</button>
+          </form>
+
+          <div class="substack-footer">
+            <span>Free newsletter on Substack</span>
+            <a href="https://buildher.substack.com/" target="_blank" rel="noopener noreferrer">Read archive &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <span>&copy; 2026 Meghana Seetharam &middot; San Francisco Bay Area</span>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/meghana-seetharam/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/mdravida19" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://x.com/mdravida19" target="_blank" rel="noopener noreferrer">X</a>
+        <a href="https://buildher.substack.com/" target="_blank" rel="noopener noreferrer">Substack</a>
+        <a href="/llms.txt">llms.txt</a>
+      </div>
     </div>
-    <div class="flex flex-col p-5 sm:p-10 items-center justify-center">
-        <h1 class="text-2xl font-bold border-black mb-4">Yo, check out my blog!</h1>
-        <iframe src="https://buildher.substack.com/embed" width="480" height="320" frameborder="0" scrolling="no"></iframe>
-    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const buttons = document.querySelectorAll('.filter-pill');
+      const cards = document.querySelectorAll('#work .work-card');
+
+      buttons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const filter = btn.getAttribute('data-filter');
+
+          buttons.forEach((b) => {
+            const isActive = b === btn;
+            b.classList.toggle('active', isActive);
+            b.setAttribute('aria-selected', String(isActive));
+          });
+
+          cards.forEach((card) => {
+            const categories = (card.getAttribute('data-category') || '').split(' ');
+            const show = filter === 'all' || categories.includes(filter);
+            card.classList.toggle('hidden', !show);
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

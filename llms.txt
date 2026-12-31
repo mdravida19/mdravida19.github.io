@@ -1,0 +1,52 @@
+# Meghana Seetharam
+
+> Senior Staff Engineer leading AI-driven growth and experimentation across a 350+ person org at Capital One. Previously Staff Engineer at Spotify (7.5 years) and Software Development Engineer at AWS. Based in the San Francisco Bay Area.
+
+- Website: https://meghana.xyz
+- Location: San Francisco Bay Area, CA
+- LinkedIn: https://www.linkedin.com/in/meghana-seetharam/
+- GitHub: https://github.com/mdravida19
+- X: https://x.com/mdravida19
+- Substack: https://buildher.substack.com/
+- Pronunciation: may-guh-naa
+
+## Platform & ML Systems
+
+Currently leading AI-driven growth and experimentation across a 350+ person org at Capital One. Selected earlier work from Spotify and AWS:
+
+- **Content Intelligence & Agentic Workflows (Spotify, 2025–2026)**: Set multi-year technical direction across 100+ engineers for content intelligence, age assurance, and minor protection. Built the pre-publication framework gating launches like [Spotify Messages](https://newsroom.spotify.com/2025-08-26/introducing-messages-a-new-way-to-share-what-you-love-on-spotify-with-friends-and-family/), cut AI pipelines from days to minutes at 10x lower cost, and shaped org-wide agentic workflows.
+- **ML Training Data Platform (Spotify, 2021–2025)**: Drove internal discovery, build-vs-buy, and vendor licensing negotiations, then built Spotify's shared annotation platform from scratch (10x throughput, 14+ core use cases, millions of human and LLM-judged labels powering 50%+ of product ML). Featured on the [Spotify Engineering Blog](https://engineering.atspotify.com/2024/10/how-we-generated-millions-of-content-annotations/).
+- **Multi-Modal Understanding & Video ID (Spotify, 2023–2026)**: Multi-modal pipelines processing 500M+ daily media assets. Shipped Spotify's first video content ID using segment-level embeddings and nearest-neighbor search (100% vs. 25.6% recall vs. perceptual hashing across 14 evasion tactics).
+- **Contextual Bandits for Automated Decisions (Spotify, 2024)**: Co-authored internal research mapping ML scores to operational actions (40% efficiency gain) with a cost-tradeoff simulator.
+- **Entity Matching Re-Architecture (Spotify, 2019–2023)**: Rebuilt 100M+ scale audio/metadata matching from PubSub to workflows (~$840K/yr saved, 10% royalty coverage lift), powering [Songwriter Pages](https://newsroom.spotify.com/2020-07-08/head-of-songwriter-and-publishing-relations-jules-parker-explains-how-spotify-is-bringing-behind-the-scenes-creators-into-the-spotlight/), [South Korea](https://newsroom.spotify.com/2021-02-01/spotify-launches-in-south-korea/), and Rights Management for 5+ years.
+- **Audiobooks "More Like This" Recommendations (Spotify, 2022)**: Architected full-stack recommendations from batch pipelines to client integration across four organizations for [Audiobooks in Spotify Premium](https://newsroom.spotify.com/2022-09-20/with-audiobooks-launching-in-the-u-s-today-spotify-is-the-home-for-all-the-audio-you-love/) (100K+ MAU at launch).
+- **Org-Wide Incident & Reliability Framework (Spotify, 2021–2023)**: Built the incident management, escalation, and blameless post-mortem standard adopted by 90% of a 300+ engineer org.
+- **AWS Cognito User Pools & Hosted UI (AWS, 2017–2019)**: Shipped core [AWS Cognito User Pools](https://aws.amazon.com/blogs/aws/new-user-pools-for-amazon-cognito/) features (50K+ daily federations) and GA control plane APIs for Hosted UI, OAuth 2.0, and SAML.
+
+## Projects
+
+### Applied AI & MLOps
+- **Echograde (2025)**: Voice AI for sales that automatically evaluates calls with an LLM judge and iterates on agent prompts.
+- **Storiel (2024–2025)**: AI story-editing and manuscript-feedback tool that analyzes pacing, character arcs, and comps in under a minute.
+- **Writefin (2025)**: AI tool for CPAs to clean trial balances, draft balance sheets and cash flow statements, and run financial ratios.
+- **Rightsize AI (2023)**: Diffusion-based virtual try-on rendering apparel across diverse body types.
+- **Helix AI (2022–2023)**: Shared dataset registry and quality layer unifying ScaleAI, Labelbox, LabelStudio, and SnorkelAI.
+
+### Fun Builds
+- **Mindfully (2022–2024)**: Crowd-sourced directory of weight-neutral, Health-At-Every-Size healthcare providers.
+- **DocSmry (2023)**: AI document summarizer (100+ downloads in week 1).
+- **ExoStories (2024)**: Interactive exoplanet habitability learning app for NASA Space Apps.
+
+## Awards, Hackathons & Speaking
+
+- **2nd Place — StartupSac Warm-Up Pitch**: https://startupsac.com/mock-investor-salon-winners/ (Storiel, Dec 2024)
+- **2nd Place — StartupSac Traction Labs Hackathon**: AI Regulatory Compliance, with Sacramento State Carlsen Center (2025)
+- **Volunteer Mentor & Judge — Hornet Hacks 4.0**: https://www.csus.edu/center/carlsen/center-spotlights/hornet-hacks.html (Sacramento State, Spring 2026)
+- **UC Berkeley x NSF I-Corps & Traction Labs**: Educational customer-discovery cohorts (2025)
+- **Volunteer Mentor — UC Davis Growth Factory Network** (2026) & **Foundess Hatch** (2025)
+- **Speaker — Spotify AI Day & SpEC**: Agentic workflows, content signals, and retrieval at scale
+
+## Writing
+
+- [How We Generated Millions of Content Annotations — Spotify Engineering Blog](https://engineering.atspotify.com/2024/10/how-we-generated-millions-of-content-annotations/)
+- [BuildHer — Substack](https://buildher.substack.com/)
